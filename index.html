@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politician Portfolio - Voice of the People</title>
+    <!-- Google Fonts: Inter & Noto Sans Malayalam -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Malayalam:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">Janapaksham</a>
+            <div class="mobile-toggle">☰</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#credibility" class="nav-link">Credibility</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#archive" class="nav-link">Archive</a></li>
+                <li><a href="#grievance" class="nav-link">Grievance</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content fade-in">
+                <h4>Welcome to the official portfolio of</h4>
+                <h1>Adv. <span class="highlight">Govind Menon</span></h1>
+                <p>Social Worker | Politician | Voice of Change</p>
+                <p>ജനങ്ങളുടെ ശബ്ദം, വികസനത്തിന്റെ കൂട്ടുക്കാരൻ.</p>
+                <div class="hero-buttons">
+                    <a href="#grievance" class="btn btn-primary">File a Grievance (പരാതി നൽകുക)</a>
+                    <a href="#projects" class="btn btn-accent" style="margin-left: 10px;">View Projects</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper fade-in">
+                <img src="https://via.placeholder.com/400x500" alt="Politician Portrait" class="hero-image">
+                <div class="hero-decoration"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Credibility Section (വിശ്വാസ്യത) -->
+    <section id="credibility" class="section credibility">
+        <div class="container">
+            <h2 class="section-title fade-in">വിശ്വാസ്യത (Credibility)</h2>
+            <p class="section-subtitle fade-in">Our Journey of Trust & Integrity</p>
+            
+            <div class="stats-grid fade-in">
+                <div class="stat-card">
+                    <div class="stat-number">15+</div>
+                    <div>Years of Service</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">500+</div>
+                    <div>Projects Completed</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">10k+</div>
+                    <div>Lives Touched</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number">100%</div>
+                    <div>Transparency</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Archive Section (വികസന രേഖ) -->
+    <section id="archive" class="section archive">
+        <div class="container">
+            <h2 class="section-title fade-in">വികസന രേഖ (Development Archive)</h2>
+            <p class="section-subtitle fade-in">Milestones of Progress</p>
+
+            <div class="timeline fade-in">
+                <!-- Item 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2024</h3>
+                        <h4>Smart Village Project</h4>
+                        <p>Implemented free Wi-Fi and digital literacy centers in 5 panchayats.</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2022</h3>
+                        <h4>Clean Water Initiative</h4>
+                        <p>Launched 'Jalam Jeevam' ensuring piped water to 1000 households.</p>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>2019</h3>
+                        <h4>Education for All</h4>
+                        <p>Renovated 12 government schools and distributed study materials.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Grievance Redressal (പരാതി പരിഹാരം) -->
+    <section id="grievance" class="section grievance">
+        <div class="container">
+            <h2 class="section-title fade-in">പരാതി പരിഹാരം (Grievance Redressal)</h2>
+            <p class="section-subtitle fade-in">We are here to listen and act</p>
+
+            <form id="grievanceForm" class="form-grid fade-in">
+                <div class="form-group">
+                    <label for="name">Name (പേര്)</label>
+                    <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number (ഫോൺ നമ്പർ)</label>
+                    <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+                </div>
+                <div class="form-group">
+                    <label for="location">Location (സ്ഥലം)</label>
+                    <input type="text" id="location" class="form-control" placeholder="Your ward/panchayat" required>
+                </div>
+                <div class="form-group">
+                    <label for="issue">Describe your Issue (പരാതി വിശദീകരിക്കുക)</label>
+                    <textarea id="issue" class="form-control" placeholder="Write your grievance here..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-accent">Submit Complaint</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Projects Section (വികസന പദ്ധതികൾ) -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title fade-in">വികസന പദ്ധതികൾ (Development Projects)</h2>
+            <p class="section-subtitle fade-in">Building a Better Future</p>
+
+            <div class="projects-grid fade-in">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x200" alt="Project 1" class="project-img">
+                    <div class="project-body">
+                        <span class="project-tag">Infrastructure</span>
+                        <h3>Road Development</h3>
+                        <p>Completed 25km of rubberized roads connecting remote villages.</p>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x200" alt="Project 2" class="project-img">
+                    <div class="project-body">
+                        <span class="project-tag">Health</span>
+                        <h3>Community Health Center</h3>
+                        <p>New 24/7 emergency wing added to the district hospital.</p>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <img src="https://via.placeholder.com/400x200" alt="Project 3" class="project-img">
+                    <div class="project-body">
+                        <span class="project-tag">Agriculture</span>
+                        <h3>Farmer Support Scheme</h3>
+                        <p>Subsidies and modern equipment provided to 200 local farmers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speeches (നിയമസഭാ/പൊതു പ്രസംഗങ്ങൾ) -->
+    <section id="speeches" class="section speeches">
+        <div class="container">
+            <h2 class="section-title fade-in">നിയമസഭാ/പൊതു പ്രസംഗങ്ങൾ</h2>
+            <p class="section-subtitle fade-in">Public Speeches & Assembly Addresses</p>
+
+            <div class="video-grid fade-in">
+                <div class="video-item">
+                    <div class="video-placeholder">Video Embed 1</div>
+                    <div style="padding: 1rem; background: white;">
+                        <h4>Budget Speech 2024</h4>
+                    </div>
+                </div>
+                <div class="video-item">
+                    <div class="video-placeholder">Video Embed 2</div>
+                    <div style="padding: 1rem; background: white;">
+                        <h4>Public Rally at Trivandrum</h4>
+                    </div>
+                </div>
+                <div class="video-item">
+                    <div class="video-placeholder">Video Embed 3</div>
+                    <div style="padding: 1rem; background: white;">
+                        <h4>Interview on News Channel</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Political Stances (രാഷ്ട്രീയ നിലപാടുകൾ) -->
+    <section id="stances" class="section stances">
+        <div class="container">
+            <h2 class="section-title fade-in">രാഷ്ട്രീയ നിലപാടുകൾ (Political Stances)</h2>
+            <p class="section-subtitle fade-in">Ideology & Vision</p>
+
+            <div class="stances-grid fade-in">
+                <div class="stance-card">
+                    <blockquote>"Development must be inclusive. No religion, caste, or creed should stay behind in our journey to progress."</blockquote>
+                    <div class="stance-footer">
+                        <span>On Secularism</span>
+                        <span>May 2023</span>
+                    </div>
+                </div>
+                <div class="stance-card">
+                    <blockquote>"We must prioritize sustainable eco-friendly tourism to protect our land while boosting the economy."</blockquote>
+                    <div class="stance-footer">
+                        <span>On Environment</span>
+                        <span>Aug 2023</span>
+                    </div>
+                </div>
+                <div class="stance-card">
+                    <blockquote>"Women empowerment starts with financial independence. That's why Kudumbashree is our priority."</blockquote>
+                    <div class="stance-footer">
+                        <span>On Women's Rights</span>
+                        <span>Jan 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="footer-links">
+                        <li>Office of Adv. Govind Menon</li>
+                        <li>MLA Quarters, Palayam, Trivandrum</li>
+                        <li>Phone: +91 98765 43210</li>
+                        <li>Email: contact@govindmenon.com</li>
+                    </ul>
+                    <div class="social-links">
+                        <a href="#" class="social-icon">FB</a>
+                        <a href="#" class="social-icon">TW</a>
+                        <a href="#" class="social-icon">IN</a>
+                        <a href="#" class="social-icon">YT</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#grievance">File a Complaint</a></li>
+                        <li><a href="#archive">Archive</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Newsletter</h3>
+                    <p style="color: rgba(255,255,255,0.7);">Subscribe to get updates on our latest development projects.</p>
+                    <div style="display: flex; gap: 0.5rem; margin-top: 1rem;">
+                        <input type="email" placeholder="Email" style="width: 100%; padding: 0.5rem; border-radius: 4px; border: none;">
+                        <button class="btn btn-accent" style="padding: 0.5rem 1rem;">Go</button>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2024 Govind Menon. All Rights Reserved. Built for the People.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
